@@ -1,0 +1,1233 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.semanticweb.org/hp/ontologies/2026/2/ub"
+         xmlns="http://www.semanticweb.org/hp/ontologies/2026/2/ub#"
+         xmlns:unti="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#">
+
+<owl:Ontology rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/ub"/>
+
+<owl:ObjectProperty rdf:about="#affects">
+  <rdfs:domain rdf:resource="#LeakEvent"/>
+  <rdfs:range rdf:resource="#PipeSegment"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#appliesTo">
+  <rdfs:domain rdf:resource="#Tender"/>
+  <rdfs:range rdf:resource="#PipeSegment"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#belongsTo">
+  <rdfs:domain rdf:resource="#WaterPipeline"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#connectedTo">
+  <rdfs:domain rdf:resource="#PipeSegment"/>
+  <rdfs:range rdf:resource="#PipeSegment"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#detects">
+  <rdfs:domain rdf:resource="#Sensor"/>
+  <rdfs:range rdf:resource="#LeakEvent"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#handledBy">
+  <rdfs:domain rdf:resource="#Tender"/>
+  <rdfs:range rdf:resource="#Contractor"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasCoordinates">
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasDocument">
+  <rdfs:domain rdf:resource="#Tender"/>
+  <rdfs:range rdf:resource="#Document"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasSegment">
+  <rdfs:domain rdf:resource="#WaterPipeline"/>
+  <rdfs:range rdf:resource="#PipeSegment"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasSensor">
+  <rdfs:domain rdf:resource="#PipeSegment"/>
+  <rdfs:range rdf:resource="#Sensor"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasTender">
+  <rdfs:domain rdf:resource="#WaterPipeline"/>
+  <rdfs:range rdf:resource="#Tender"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#locatedIn">
+  <rdfs:domain rdf:resource="#LeakEvent"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#locatedInArea">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#madeOf">
+  <rdfs:domain rdf:resource="#PipeSegment"/>
+  <rdfs:range rdf:resource="#PipeMaterial"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#occursAt">
+  <rdfs:domain rdf:resource="#LeakEvent"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#runsUnder">
+  <rdfs:domain rdf:resource="#WaterPipeline"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#usedIn">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdfs:domain rdf:resource="#PipeMaterial"/>
+  <rdfs:range rdf:resource="#PipeSegment"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasArea">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasCity">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#District"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#City"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasDistrict">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#State"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#District"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasState">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Country"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#State"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasStreet">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasWard"/>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasZone">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#City"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#partOfArea">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#partOfWard">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#partOfZone">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#subZoneOf">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+  <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasContract">
+  <rdfs:domain rdf:resource="#Tender"/>
+  <rdfs:range rdf:resource="#Contract"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#awardedTo">
+  <rdfs:domain rdf:resource="#Contract"/>
+  <rdfs:range rdf:resource="#Contractor"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#executes">
+  <rdfs:domain rdf:resource="#Contractor"/>
+  <rdfs:range rdf:resource="#WorkOrder"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#workOn">
+  <rdfs:domain rdf:resource="#WorkOrder"/>
+  <rdfs:range rdf:resource="#PipeSegment"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#performedBy">
+  <rdfs:domain rdf:resource="#MaintenanceRecord"/>
+  <rdfs:range rdf:resource="#Contractor"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#fixes">
+  <rdfs:domain rdf:resource="#MaintenanceRecord"/>
+  <rdfs:range rdf:resource="#PipeSegment"/>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#hasDate">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasDiameter">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasLatitude">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasLength">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasLifeSpan"/>
+
+<owl:DatatypeProperty rdf:about="#hasLongitude">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasMaterialName"/>
+
+<owl:DatatypeProperty rdf:about="#hasPipeID">
+  <rdfs:domain rdf:resource="#PipeSegment"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasReason">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasSeverity">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasStatus">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasTenderAmount">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasTenderNo">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasValue">
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasDirection">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasName">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#hasWardNumber">
+  <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasCompanyName">
+  <rdfs:domain rdf:resource="#Contractor"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasExperienceYears">
+  <rdfs:domain rdf:resource="#Contractor"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasRepairType">
+  <rdfs:domain rdf:resource="#MaintenanceRecord"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasRepairCost">
+  <rdfs:domain rdf:resource="#MaintenanceRecord"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#Contractor">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#AdministrationEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CorroisonLeak">
+  <rdfs:subClassOf rdf:resource="#LeakEvent"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CrackLeak">
+  <rdfs:subClassOf rdf:resource="#LeakEvent"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DI">
+  <rdfs:subClassOf rdf:resource="#PipeMaterial"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Document">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#AdministrationEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="#HDPE">
+  <rdfs:subClassOf rdf:resource="#PipeMaterial"/>
+</owl:Class>
+
+<owl:Class rdf:about="#JointFailure">
+  <rdfs:subClassOf rdf:resource="#LeakEvent"/>
+</owl:Class>
+
+<owl:Class rdf:about="#LeakEvent">
+  <rdfs:subClassOf rdf:resource="#WaterEvent"/>
+</owl:Class>
+
+<owl:Class rdf:about="#MaintenanceRecord">
+  <rdfs:subClassOf rdf:resource="#WaterEvent"/>
+</owl:Class>
+
+<owl:Class rdf:about="#PVC">
+  <rdfs:subClassOf rdf:resource="#PipeMaterial"/>
+</owl:Class>
+
+<owl:Class rdf:about="#PipeBreak">
+  <rdfs:subClassOf rdf:resource="#LeakEvent"/>
+</owl:Class>
+
+<owl:Class rdf:about="#PipeMaterial">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#UrbanInfrastructure"/>
+</owl:Class>
+
+<owl:Class rdf:about="#PipeSegment">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#NetworkEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Sensor">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#NetworkEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Steel">
+  <rdfs:subClassOf rdf:resource="#PipeMaterial"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Tender">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#AdministrationEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Valve">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#NetworkEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="#WaterEvent">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Event"/>
+</owl:Class>
+
+<owl:Class rdf:about="#WaterPipeline">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#NetworkEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#AdministrationEntity">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#UrbanInfrastructure"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#City">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Country">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#District">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Event">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#UrbanInfrastructure"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#UrbanInfrastructure"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#MunicipalCorporation">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#AdministrationEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#NetworkEntity">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#UrbanInfrastructure"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#State">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#UrbanInfrastructure"/>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone">
+  <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GeoEntity"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Department">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Contract">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#WorkOrder">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#A1_travelandSpeed_parcel_Services">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="#Vinayagar_Koil_Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Advaitha_Ashram_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Alpha_Womens_Care">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="#Kalaimagal_Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ambedkar_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#KP_Karadu"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Anna_salai">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <hasCoordinates rdf:resource="#Coord_Anna_salai"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Omalur_Main_Road"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Arthanari_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Balaji_Nagar_1st_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <hasCoordinates rdf:resource="#Coord_Balaji_Nagar_1st_Street"/>
+  <unti:partOfArea rdf:resource="#Advaitha_Ashram_Road"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Bharathi_street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Omalur_Main_Road"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Bhavani_hospital">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="#Raghavan_Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Burn_Co_Colony_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#IT_Park_Area"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Anna_salai">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.67336</hasLatitude>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.13651</hasLatitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Balaji_Nagar_1st_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.674851</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.161218</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Kalaimagal_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.674034</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.138718</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Kalappakaran_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.674169</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.139176</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Manickavasagar_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.675391</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.141881</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Perumal_Koil_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.674743</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.138161</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Raghavan_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.674691</hasLatitude>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.135799</hasLatitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Rajaji_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.672263</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.138091</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Ram_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.671775</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.135727</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Sathyanarayanan_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.672516</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.138685</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Coord_Vinayagar_Koil_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#GISCoordinates"/>
+  <hasLatitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.673543</hasLatitude>
+  <hasLongitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.137389</hasLongitude>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DI_1">
+  <rdf:type rdf:resource="#PipeMaterial"/>
+  <hasLifeSpan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</hasLifeSpan>
+  <hasMaterialName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ductile Iron</hasMaterialName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HDPE_1">
+  <rdf:type rdf:resource="#PipeMaterial"/>
+  <hasLifeSpan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</hasLifeSpan>
+  <hasMaterialName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HighDensityPolyethylene</hasMaterialName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Hostel_Salem_Castle">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="#Anna_salai"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Hotel_Cenneys_Gateway">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="#Raghavan_Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Jayalakshmi_Complex_Shoppingmall">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="#Bharathi_street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Kalaimagal_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <hasCoordinates rdf:resource="#Coord_Kalaimagal_Street"/>
+  <unti:partOfArea rdf:resource="#5_roads"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Kalappakaran_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Kamanaickenpatti_Main_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Kamanaickenpatti_Village"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leak_AnnaSalai_1">
+  <rdf:type rdf:resource="#PipeBreak"/>
+  <affects rdf:resource="#PipeSeg_AnnaSalai_1"/>
+  <locatedIn rdf:resource="#Swarnapuri_Main_Area"/>
+  <occursAt rdf:resource="#Anna_salai"/>
+  <hasReason rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pipe Burst</hasReason>
+  <hasSeverity rdf:datatype="http://www.w3.org/2001/XMLSchema#string">High</hasSeverity>
+  <hasStatus rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Open</hasStatus>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leak_AnnaSalai_Corroison">
+  <rdf:type rdf:resource="#CorroisonLeak"/>
+  <affects rdf:resource="#PipeSeg_AnnaSalai_2"/>
+  <locatedIn rdf:resource="#Swarnapuri_Main_Area"/>
+  <occursAt rdf:resource="#Anna_salai"/>
+  <hasReason rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Corroison</hasReason>
+  <hasSeverity rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Medium</hasSeverity>
+  <hasStatus rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Open</hasStatus>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leak_Rajaji_1">
+  <rdf:type rdf:resource="#JointFailure"/>
+  <affects rdf:resource="#PipSeg_Rajaji_1"/>
+  <occursAt rdf:resource="#Rajaji_Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leak_Ramnagar_1">
+  <rdf:type rdf:resource="#CrackLeak"/>
+  <affects rdf:resource="#PipSeg_RamNagar_1"/>
+  <occursAt rdf:resource="#Ram_Nagar"/>
+  <hasReason rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crack</hasReason>
+  <hasSeverity rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Medium</hasSeverity>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Mamangam_Main_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#IT_Park_Area"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Manickavasagar_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="#Advaitha_Ashram_Road"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Mariamman_Koil_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Kamanaickenpatti_Village"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Mottur_Colony_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Jagir_Peria_Mottur"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Mulluvadi_Gate_Main_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Mulluvadi_Gate_North"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#New_bustand">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Swarnapuri_Enclave"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Olive_Ayurvedic_centre">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="#Kalappakaran_Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PVC_1">
+  <rdf:type rdf:resource="#PipeMaterial"/>
+  <hasLifeSpan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</hasLifeSpan>
+  <hasMaterialName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PVC</hasMaterialName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Perumal_Koil_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <hasCoordinates rdf:resource="#Coord_Perumal_Koil_Street"/>
+  <unti:partOfArea rdf:resource="#5_roads"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Pillayar_Koil_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Kamanaickenpatti_Village"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipSeg_Rajaji_1">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipSeg_Rajaji_2"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">95</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RJ_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipSeg_Rajaji_2">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">95</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RJ_002</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipSeg_RamNagar_1">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipSeg_RamNagar_2"/>
+  <madeOf rdf:resource="#PVC_1"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">105.0</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RN_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipSeg_RamNagar_2">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipSeg_RamNagar_3"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">105.0</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RN_002</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipSeg_RamNagar_3">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">105.0</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RN_003</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipSeg_Sathya_1">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipSeg_Sathya_2"/>
+  <madeOf rdf:resource="#Steel_1"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">150.0</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SS_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipSeg_Sathya_2">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">150.0</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SS_002</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_AnnaSalai_1">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipeSeg_AnnaSalai_2"/>
+  <madeOf rdf:resource="#DI_1"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">110</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AS_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_AnnaSalai_2">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipeSeg_AnnaSalai_3"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">110.0</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AS_002</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_AnnaSalai_3">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipeSeg_AnnaSalai_4"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">110.0</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AS_003</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_AnnaSalai_4">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AS_004</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_Kalaimagal_001">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipeSeg_Kalaimagal_002"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_Kalaimagal_002">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM_002</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_Kalappakaran_1">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">130</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KP_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_Manickavasagar_1">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">110</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MC_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_Raghavan_1">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RG_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_Vinayagar_1">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <connectedTo rdf:resource="#PipeSeg_Vinayagar_2"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VK_001</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PipeSeg_Vinayagar_2">
+  <rdf:type rdf:resource="#PipeSegment"/>
+  <hasDiameter rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasDiameter>
+  <hasLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hasLength>
+  <hasPipeID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VK_002</hasPipeID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Pipeline_Swarnapuri_Main">
+  <rdf:type rdf:resource="#WaterPipeline"/>
+  <hasSegment rdf:resource="#PipSeg_Rajaji_1"/>
+  <hasSegment rdf:resource="#PipSeg_Rajaji_2"/>
+  <hasSegment rdf:resource="#PipSeg_RamNagar_1"/>
+  <hasSegment rdf:resource="#PipSeg_RamNagar_2"/>
+  <hasSegment rdf:resource="#PipSeg_RamNagar_3"/>
+  <hasSegment rdf:resource="#PipSeg_Sathya_1"/>
+  <hasSegment rdf:resource="#PipSeg_Sathya_2"/>
+  <hasSegment rdf:resource="#PipeSeg_AnnaSalai_1"/>
+  <hasSegment rdf:resource="#PipeSeg_AnnaSalai_2"/>
+  <hasSegment rdf:resource="#PipeSeg_AnnaSalai_3"/>
+  <hasSegment rdf:resource="#PipeSeg_AnnaSalai_4"/>
+  <hasSegment rdf:resource="#PipeSeg_Kalaimagal_001"/>
+  <hasSegment rdf:resource="#PipeSeg_Kalaimagal_002"/>
+  <hasSegment rdf:resource="#PipeSeg_Kalappakaran_1"/>
+  <hasSegment rdf:resource="#PipeSeg_Vinayagar_1"/>
+  <hasSegment rdf:resource="#PipeSeg_Vinayagar_2"/>
+  <locatedIn rdf:resource="#Swarnapuri_Main_Area"/>
+  <runsUnder rdf:resource="#Anna_salai"/>
+  <runsUnder rdf:resource="#Balaji_Nagar_1st_Street"/>
+  <runsUnder rdf:resource="#Kalaimagal_Street"/>
+  <runsUnder rdf:resource="#Kalappakaran_Street"/>
+  <runsUnder rdf:resource="#Manickavasagar_Street"/>
+  <runsUnder rdf:resource="#Perumal_Koil_Street"/>
+  <runsUnder rdf:resource="#Raghavan_Street"/>
+  <runsUnder rdf:resource="#Rajaji_Street"/>
+  <runsUnder rdf:resource="#Ram_Nagar"/>
+  <runsUnder rdf:resource="#Sathyanarayanan_Street"/>
+  <runsUnder rdf:resource="#Vinayagar_Koil_Street"/>
+  <hasTender rdf:resource="#Tender_SW_2024_001"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Radhai_Speciality_Hospital">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Raghavan_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Omalur_Main_Road"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Railway_Colony_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Mulluvadi_Gate_North"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rajaji_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <hasCoordinates rdf:resource="#Coord_Rajaji_Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Omalur_Main_Road"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ram_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <hasCoordinates rdf:resource="#Coord_Ram_Nagar"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Swarnapuri_Enclave"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Sathyanarayanan_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <hasCoordinates rdf:resource="#Coord_Sathyanarayanan_Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Selvi_Mess">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SriLakshmiVilas">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Landmark"/>
+  <locatedInArea rdf:resource="#Balaji_Nagar_1st_Street"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Steel_1">
+  <rdf:type rdf:resource="#PipeMaterial"/>
+  <hasLifeSpan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</hasLifeSpan>
+  <hasMaterialName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">steel</hasMaterialName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Swarnapuri_Main_Area">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Thanthai_Periyar_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#KP_Karadu"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Vinayagar_Koil_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <hasCoordinates rdf:resource="#Coord_Vinayagar_Koil_Street"/>
+  <unti:partOfArea rdf:resource="#5_roads"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#5_roads">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Alagapuram_Kattur">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward4"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Alagapuram_Pudur">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward3"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#AmmapetZone">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+  <unti:hasDirection rdf:datatype="http://www.w3.org/2001/XMLSchema#string">East</unti:hasDirection>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ammapet</unti:hasName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Anna_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward6"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Balaji_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward3"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Bharathi_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward2"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Brindavan_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward5"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Chinnasamy_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward6"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Erumapalayam_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward6"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Fairlands_Extension">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward5"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ganapathi_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward2"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#HasthampattyZone">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+  <unti:hasDirection rdf:datatype="http://www.w3.org/2001/XMLSchema#string">North</unti:hasDirection>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hasthampatty</unti:hasName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#IT_Park_Area">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward2"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Jagir_Peria_Mottur">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward1"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Junction_Main_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#KP_Karadu">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward1"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Kamanaickenpatti_Village">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward1"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Kandampatti_Bypass">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Salem_Steel_Plant_Road"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward8"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#KondalampattyZone">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+  <unti:hasDirection rdf:datatype="http://www.w3.org/2001/XMLSchema#string">South</unti:hasDirection>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kondalampatty</unti:hasName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Lakshmi_Garden">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward8"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Lakshmi_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward3"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Meyyanur_Main_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward5"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Mulluvadi_Gate_North">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward1"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Muniappan_Koil_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Jagir_Peria_Mottur"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Murugan_Koil_Street">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward8"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Nedunchalai_Nagar">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward4"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Omalur_Main_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Pallapatti_High_School_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward6"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Peria_Mottur_Main_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Street"/>
+  <unti:partOfArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Jagir_Peria_Mottur"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Periyapatti">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward3"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Reddiyur_West">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward4"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SalemEastZone">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SalemNorthZone">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SalemSouthZone">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SalemWestZone">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Salem_Steel_Plant_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward8"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Siddhar_Koil_Main_Road">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward2"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#State_Bank_Colony">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward5"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Zone"/>
+  <unti:subZoneOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SalemWestZone"/>
+  <unti:hasDirection rdf:datatype="http://www.w3.org/2001/XMLSchema#string">West</unti:hasDirection>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suramangalam</unti:hasName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Swarnapuri_Enclave">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Vaikunthapa_Layout">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Area"/>
+  <unti:partOfWard rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward4"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward1">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Jagir_Peria_Mottur"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone"/>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jagir Kamanaickenpatti</unti:hasName>
+  <unti:hasWardNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</unti:hasWardNumber>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward2">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Bharathi_Nagar"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ganapathi_Nagar"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#IT_Park_Area"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Siddhar_Koil_Main_Road"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone"/>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jagir Ammapalayam</unti:hasName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward3">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Alagapuram_Pudur"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Balaji_Nagar"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Lakshmi_Nagar"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Periyapatti"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone"/>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Narasothipatti</unti:hasName>
+  <unti:hasWardNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</unti:hasWardNumber>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward4">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Alagapuram_Kattur"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Nedunchalai_Nagar"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Reddiyur_West"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Vaikunthapa_Layout"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone"/>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reddiyur</unti:hasName>
+  <unti:hasWardNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</unti:hasWardNumber>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward5">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Brindavan_Road"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Fairlands_Extension"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Meyyanur_Main_Road"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#State_Bank_Colony"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone"/>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alagapuram (Meyyanur Road)</unti:hasName>
+  <unti:hasWardNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</unti:hasWardNumber>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward6">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Anna_Nagar"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Chinnasamy_Nagar"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Erumapalayam_Road"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Pallapatti_High_School_Road"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone"/>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pallapatti</unti:hasName>
+  <unti:hasWardNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</unti:hasWardNumber>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward7">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Junction_Main_Road"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Omalur_Main_Road"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Swarnapuri_Enclave"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone"/>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Swarnapuri</unti:hasName>
+  <unti:hasWardNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</unti:hasWardNumber>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward8">
+  <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Ward"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Kandampatti_Bypass"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Lakshmi_Garden"/>
+  <unti:hasArea rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#Murugan_Koil_Street"/>
+  <unti:partOfZone rdf:resource="http://www.semanticweb.org/hp/ontologies/2026/2/untitled-ontology-30#SuramangalamZone"/>
+  <unti:hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kandampatti (North)</unti:hasName>
+  <unti:hasWardNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.0</unti:hasWardNumber>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Salem_Corporation_WaterDept">
+  <rdf:type rdf:resource="#Department"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Tender_SW_2024_001">
+  <rdf:type rdf:resource="#Tender"/>
+  <hasContract rdf:resource="#Contract_SW_001"/>
+  <hasTenderNo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SWM_WATER_2024_001</hasTenderNo>
+  <hasTenderAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7500000</hasTenderAmount>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Contract_SW_001">
+  <rdf:type rdf:resource="#Contract"/>
+  <awardedTo rdf:resource="#Kaveri_Infrastructure_Ltd"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Kaveri_Infrastructure_Ltd">
+  <rdf:type rdf:resource="#Contractor"/>
+  <executes rdf:resource="#WorkOrder_AnnaSalai_Repair"/>
+  <hasCompanyName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kaveri Infrastructure Ltd</hasCompanyName>
+  <hasExperienceYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</hasExperienceYears>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#WorkOrder_AnnaSalai_Repair">
+  <rdf:type rdf:resource="#WorkOrder"/>
+  <workOn rdf:resource="#PipeSeg_AnnaSalai_1"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Maintenance_AnnaSalai_2024">
+  <rdf:type rdf:resource="#MaintenanceRecord"/>
+  <performedBy rdf:resource="#Kaveri_Infrastructure_Ltd"/>
+  <fixes rdf:resource="#PipeSeg_AnnaSalai_1"/>
+  <hasRepairType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Leak Fixing</hasRepairType>
+  <hasRepairCost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25000</hasRepairCost>
+</owl:NamedIndividual>
+
+
+</rdf:RDF>
